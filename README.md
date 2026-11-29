@@ -65,6 +65,7 @@ Needs `~/ASICAP/.venv` (numpy, OpenCV, SciPy, rawpy) and `exiftool`.
 | `client/focustrack.py` | V-curve of the same stars across a focus bracket (best lens position) |
 | `client/dngstack.py` | Dark- and flat-calibrated, foreground-masked, star-registered stack of DNGs (see its docstring) |
 | `client/phonesolve.py` | Blind plate solve of a stack (known scale, star pairs vs Yale BSC); pointing in alt/az and where `--target` (default M31) sits |
+| `client/skyannotate.py` | Annotate a finished wide-field image from its plate solve: constellation figures, star names, deep-sky objects at true size and orientation, north arrow, scale bar |
 | `catalog/bsc_v6.csv` | Yale Bright Star Catalogue, V < 6 (VizieR V/50, 5023 stars) |
 
 Measured on the iPhone Air (2026-10-19): star focus at **lens position 0.867–0.871** (sharp
